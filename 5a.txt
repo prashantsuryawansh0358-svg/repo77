@@ -1,3 +1,7 @@
 hi
 hlo
+HEAD
 fire
+
+bye
+7d67d1d (committing 3rd line in fb1 branch)
